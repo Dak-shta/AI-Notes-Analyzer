@@ -1,0 +1,15 @@
+# Python
+__pycache__/
+*.pyc
+myenv/
+venv/
+
+# React
+node_modules/
+dist/
+
+# Environment
+.env
+
+# Uploads
+uploads/
